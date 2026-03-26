@@ -1,2 +1,5 @@
 # ai-powered-code-pairing-and-review-platform
-Code together, smarter
+
+This repository was created by [FYPGang](https://fypgang.com).
+
+See `ARCHITECTURE.md` for the full technical architecture document.
